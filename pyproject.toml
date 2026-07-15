@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "photometry-logistic-regression-pipeline"
+version = "0.1.0"
+description = "A reproducible logistic-regression pipeline for event-aligned photometry classification, statistics, and export."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "lifelines==0.30.0",
+    "matplotlib==3.10.6",
+    "numpy==2.3.3",
+    "openpyxl==3.1.5",
+    "pandas==2.3.2",
+    "scikit-learn==1.7.2",
+    "scipy==1.16.2",
+    "seaborn==0.13.2",
+    "tqdm==4.67.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mypy==1.17.1",
+    "pytest==8.4.2",
+]
+
+[tool.setuptools.packages.find]
+include = ["photometry_pipeline*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

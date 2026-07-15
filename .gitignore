@@ -1,0 +1,44 @@
+# ---- Python cache & virtualenvs ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+venv/
+.env/
+
+# ---- IDE/editor configs ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- Build/test caches ----
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+*.log
+
+# ---- Data & outputs ----
+outputs/
+*.xlsx
+*.csv
+*.npy
+*.npz
+/local
+# Ship the bundled example dataset despite the *.xlsx rule above.
+!data/photometry_data.xlsx
+
+# ---- Figures ----
+*.png
+*.svg
+*.pdf
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
